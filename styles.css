@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #8fd5ff;
+  color: #24324a;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.game-shell {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9), 1120px);
+  aspect-ratio: 16 / 9;
+  max-height: 100vh;
+  background: #8fd5ff;
+  border: 6px solid #24324a;
+  box-shadow: 0 18px 0 rgba(36, 50, 74, 0.18);
+  overflow: hidden;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  background: #8fd5ff;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 18px;
+  text-align: center;
+  background: rgba(143, 213, 255, 0.78);
+}
+
+.overlay h1,
+.overlay h2 {
+  margin: 0;
+  color: #24324a;
+  text-shadow: 3px 3px 0 #ffffff;
+}
+
+.overlay h1 {
+  font-size: 48px;
+}
+
+.overlay h2 {
+  font-size: 34px;
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+button {
+  min-width: 170px;
+  border: 4px solid #24324a;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #ffe66d;
+  color: #24324a;
+  font: 700 17px "Trebuchet MS", Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #c99c2e;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #c99c2e;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hud {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  color: #24324a;
+  font-size: 20px;
+  font-weight: 800;
+  text-shadow: 2px 2px 0 #ffffff;
+}
+
+.hidden {
+  display: none;
+}

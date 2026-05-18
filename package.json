@@ -1,0 +1,10 @@
+{
+  "name": "pixel-platformer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node --watch-path=src --watch-path=. ./src/dev-server.js"
+  }
+}
